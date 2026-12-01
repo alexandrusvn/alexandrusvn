@@ -112,38 +112,6 @@ me.say_hi()
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alexandrusvn&bg_color=0d1117&color=22d3ee&line=a78bfa&point=ffffff&area=true&hide_border=true"/>
-</div>
-
----
-
-## 🐍 Watch My Contributions Get Eaten
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alexandrusvn/alexandrusvn/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alexandrusvn/alexandrusvn/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/alexandrusvn/alexandrusvn/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</div>
-
----
-
-## 💭 My Philosophy
-
-<div align="center">
-
-*"Data tells a story. Curiosity makes it worth discovering."*
-
-**Explore. Analyze. Build. Repeat.**
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
