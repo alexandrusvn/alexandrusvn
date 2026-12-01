@@ -99,18 +99,17 @@ me.say_hi()
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=alexandrusvn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandrusvn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE"/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=alexandrusvn&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=22D3EE"/>
 
 </div>
 
 ---
+
 
 ## 🤝 Let's Connect
 
